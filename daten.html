@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>67 Megasport – Daten & Community</title>
+  <!-- Tailwind CSS CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+  <!-- Google Fonts: Oswald -->
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&display=swap" rel="stylesheet">
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <style>
+    body { background: #121212; font-family: 'Oswald', Arial, sans-serif; }
+    .neon-green { color: #CCFF00; }
+    .bg-neon-green { background-color: #CCFF00; }
+    .glass {
+      background: rgba(30,30,30,0.7);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      border: 1.5px solid rgba(204,255,0,0.15);
+    }
+    .font-oswald { font-family: 'Oswald', Arial, sans-serif; }
+    .pulse {
+      animation: pulse 1.5s infinite;
+    }
+    @keyframes pulse {
+      0%, 100% { color: #CCFF00; text-shadow: 0 0 8px #CCFF00; }
+      50% { color: #eaff7f; text-shadow: 0 0 24px #CCFF00; }
+    }
+    /* Datawrapper Table Styling */
+    #datawrapper-chart-ZAovK {
+      filter: brightness(1.2) contrast(1.3);
+    }
+    .datawrapper-wrapper {
+      background: #1A1A1A !important;
+      border: 2px solid #CCFF00 !important;
+      border-radius: 1rem !important;
+    }
+  </style>
+</head>
+<body class="text-white">
+  <!-- Sticky Glass Header -->
+  <header class="sticky top-0 z-50 w-full flex items-center justify-between px-4 py-4 glass shadow-lg">
+    <a href="index.html" class="text-xl md:text-2xl font-bold neon-green font-oswald tracking-widest">67 Megasport</a>
+    <a href="index.html" class="bg-neon-green text-black font-bold px-4 py-2 rounded-lg shadow-md transition hover:scale-105 hover:glow">Zurück zur Übersicht</a>
+  </header>
+
+  <!-- Hero -->
+  <section class="container mx-auto text-center py-10 px-4">
+    <h1 class="text-3xl md:text-5xl font-bold neon-green font-oswald mb-2">DATEN & COMMUNITY</h1>
+    <p class="text-lg text-gray-300 max-w-xl mx-auto">Echtzeit-Einblicke in Laras Trainingseinheiten.</p>
+  </section>
+
+  <!-- Statistik-Karten -->
+  <section class="container mx-auto grid grid-cols-1 md:grid-cols-3 gap-8 py-8 px-4">
+    <!-- Card 1 -->
+    <div class="glass rounded-2xl p-8 flex flex-col items-center shadow-lg">
+      <i data-lucide="users" class="w-10 h-10 neon-green mb-3"></i>
+      <div class="text-5xl font-extrabold pulse">42</div>
+      <div class="text-lg font-bold mt-2">Aktive Teilnehmer</div>
+    </div>
+    <!-- Card 2 -->
+    <div class="glass rounded-2xl p-8 flex flex-col items-center shadow-lg">
+      <i data-lucide="flame" class="w-10 h-10 neon-green mb-3"></i>
+      <div class="text-5xl font-extrabold">12</div>
+      <div class="text-lg font-bold mt-2">Marathon-Base</div>
+    </div>
+    <!-- Card 3 -->
+    <div class="glass rounded-2xl p-8 flex flex-col items-center shadow-lg">
+      <i data-lucide="map-pin" class="w-10 h-10 neon-green mb-3"></i>
+      <div class="text-5xl font-extrabold">156</div>
+      <div class="text-lg font-bold mt-2">Outdoor-Sessions</div>
+    </div>
+  </section>
+
+  <!-- Kurs-Auslastung -->
+  <section class="container mx-auto py-8 px-4 max-w-2xl">
+    <h2 class="text-2xl font-bold neon-green font-oswald mb-6">Kurs-Auslastung</h2>
+    <div class="space-y-6">
+      <!-- Kurs 1 -->
+      <div>
+        <div class="flex justify-between items-center mb-1">
+          <span class="font-bold">HIIT Blast</span>
+          <span class="text-sm text-gray-400">8/12 belegt</span>
+        </div>
+        <div class="w-full h-4 bg-zinc-800 rounded-full overflow-hidden">
+          <div class="h-4 bg-lime-400" style="width:66.6%"></div>
+        </div>
+      </div>
+      <!-- Kurs 2 -->
+      <div>
+        <div class="flex justify-between items-center mb-1">
+          <span class="font-bold">Early Bird Run</span>
+          <span class="text-sm text-gray-400">12/12 belegt</span>
+        </div>
+        <div class="w-full h-4 bg-zinc-800 rounded-full overflow-hidden">
+          <div class="h-4 bg-lime-400" style="width:100%"></div>
+        </div>
+      </div>
+      <!-- Kurs 3 -->
+      <div>
+        <div class="flex justify-between items-center mb-1">
+          <span class="font-bold">Technik-Workshop</span>
+          <span class="text-sm text-gray-400">3/12 belegt</span>
+        </div>
+        <div class="w-full h-4 bg-zinc-800 rounded-full overflow-hidden">
+          <div class="h-4 bg-lime-400" style="width:25%"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Teilnehmerzahlen Tabelle -->
+  <section class="container mx-auto py-8 px-4 max-w-2xl">
+    <h2 class="text-2xl font-bold neon-green font-oswald mb-6">Trainings-Statistiken</h2>
+    <div class="glass rounded-2xl shadow-lg overflow-hidden border-2 border-neon-green">
+      <div class="bg-green-700 h-2"></div>
+      <table class="w-full text-white font-oswald">
+        <thead>
+          <tr class="bg-gray-900 border-b border-gray-700">
+            <th class="px-6 py-4 text-left text-lg font-bold neon-green">Teilnehmerzahlen</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="bg-gray-800 hover:bg-gray-700 transition border-b border-gray-700">
+            <td class="px-6 py-4">26.01.2026 – 6 Personen</td>
+          </tr>
+          <tr class="bg-gray-900 hover:bg-gray-800 transition border-b border-gray-700">
+            <td class="px-6 py-4">29.01.2026 – 9 Personen</td>
+          </tr>
+          <tr class="bg-gray-800 hover:bg-gray-700 transition border-b border-gray-700">
+            <td class="px-6 py-4">02.02.2026 – 7 Personen</td>
+          </tr>
+          <tr class="bg-gray-900 hover:bg-gray-800 transition border-b border-gray-700">
+            <td class="px-6 py-4">05.02.2026 – 5 Personen</td>
+          </tr>
+          <tr class="bg-gray-800 hover:bg-gray-700 transition border-b border-gray-700">
+            <td class="px-6 py-4">09.02.2026 – 10 Personen</td>
+          </tr>
+          <tr class="bg-gray-900 hover:bg-gray-800 transition">
+            <td class="px-6 py-4">12.02.2026 – 3 Personen</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="container mx-auto text-center py-6 px-4">
+    <p class="text-gray-500 text-sm">Daten werden wöchentlich aktualisiert.</p>
+  </section>
+
+  <script>
+    lucide.createIcons();
+  </script>
+
+  <!--
+  =============================
+  MANUELLE DATENÄNDERUNG:
+  =============================
+  Lara kann die Zahlen für Teilnehmer, Marathon-Base, Outdoor-Sessions und Kursbelegung direkt im HTML-Code in den jeweiligen <div> oder <span> Elementen anpassen (z.B. "42", "12", "156", "8/12 belegt").
+  =============================
+  -->
+</body>
+</html>
